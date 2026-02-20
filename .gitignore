@@ -1,0 +1,12 @@
+__pycache__/
+.streamlit/
+*.py[cod]
+*$py.class
+env/
+venv/
+ENV/
+.env
+.venv
+.pytest_cache/
+.vscode/
+.idea/
